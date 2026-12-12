@@ -302,7 +302,11 @@ footer ul a:hover{color:var(--brand)}
 .topbar a:hover{color:#35D2FA}
 .social{display:flex;gap:8px}
 .social a{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08)}
-.social a:hover{background:#1270E8}
+.social a{transition:transform .2s,filter .2s}
+.social a:hover{transform:translateY(-1px) scale(1.08);filter:brightness(1.1)}
+.social a[href*="linkedin"]{background:#0A66C2}
+.social a[href*="instagram"]{background:radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%)}
+.social a[href*="wa.me"]{background:#25D366}
 .social svg{width:13px;height:13px;color:#fff}
 @media (max-width:760px){.topbar .tb-hide{display:none}}
 
@@ -433,15 +437,14 @@ footer ul a:hover{color:var(--brand)}
 <div class="topbar">
   <div class="wrap">
     <div class="tb-group">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-s="email">info@workvanta.com</span></span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-s="phone">+1 (504) 318-8521</span></span>
-      <span class="tb-hide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-s="hours">Mon–Fri, 9 AM – 6 PM ET</span></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@workvanta.com</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+1 (504) 318-8521</span>
+      <span class="tb-hide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mon–Fri, 9 AM – 6 PM ET</span>
     </div>
     <div class="social" aria-label="WorkVanta on social media">
-      <a data-link="linkedin" href="https://www.linkedin.com/company/workvantatechnologies/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 9h3v11h-3zM6 3.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V20h-3z"/></svg></a>
-      <a data-link="facebook" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4.5h-3c-2.5 0-4 1.6-4 4V11H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V8.8c0-.5.3-.8.5-.8z"/></svg></a>
-      <a data-link="instagram" href="https://www.instagram.com/workvantatechnologies" target="_blank" rel="noopener noreferrer" aria-label="WorkVanta on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg></a>
-      <a data-link="whatsapp" href="https://wa.me/9214359522" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.3 4.2 4.5 4.7l1-1.2 1.8.8c-.2 1-1 1.7-2 1.7-3 0-6.3-3.3-6.3-6.3 0-1 .7-1.8 1.7-2l.8 1.8z" stroke-width="1.4"/></svg></a>
+      <a href="https://www.linkedin.com/company/workvantatechnologies/" target="_blank" rel="noopener noreferrer" aria-label="WorkVanta on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 9h3v11h-3zM6 3.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V20h-3z"/></svg></a>
+      <a href="https://www.instagram.com/workvantatechnologies" target="_blank" rel="noopener noreferrer" aria-label="WorkVanta on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg></a>
+      <a href="https://wa.me/+15043188521" target="_blank" rel="noopener noreferrer" aria-label="Chat with WorkVanta on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.3 4.2 4.5 4.7l1-1.2 1.8.8c-.2 1-1 1.7-2 1.7-3 0-6.3-3.3-6.3-6.3 0-1 .7-1.8 1.7-2l.8 1.8z" stroke-width="1.4"/></svg></a>
     </div>
   </div>
 </div>
@@ -847,10 +850,10 @@ footer ul a:hover{color:var(--brand)}
       <div>
         <h4>Contact</h4>
         <ul>
-          <li class="contact-line"><span data-s="email">info@workvanta.com</span><button class="copy-btn" data-copy="info@workvanta.com" data-copy-s="email">Copy</button></li>
-          <li class="contact-line"><span data-s="phone">+1 (504) 318-8521</span><button class="copy-btn" data-copy="+1 (504) 318-8521" data-copy-s="phone">Copy</button></li>
-          <li class="contact-line"><span data-s="hours">Mon–Fri, 9 AM – 6 PM ET</span></li>
-          <li class="contact-line"><span data-s="address">Office address, City, State ZIP</span></li>
+          <li class="contact-line"><span>info@workvanta.com</span><button class="copy-btn" data-copy="info@workvanta.com">Copy</button></li>
+          <li class="contact-line"><span>+1 (504) 318-8521</span><button class="copy-btn" data-copy="+1 (504) 318-8521">Copy</button></li>
+          <li class="contact-line"><span>Mon–Fri, 9 AM – 6 PM ET</span></li>
+          <li class="contact-line"><span>Suite 925, Austin, TX 78701</span></li>
         </ul>
       </div>
     </div>
@@ -879,27 +882,10 @@ footer ul a:hover{color:var(--brand)}
   </form>
 </div>
 
-<script src="config.js"></script>
 <script>
-const API = (window.WORKVANTA_API || "").replace(/\/$/, "");
 const AUTHS = ["OPT","H4 EAD","GC EAD","Green Card","US Citizen"];
 const ALL = AUTHS;
-const SITE = {email:"info@workvanta.com",phone:"+1 (000) 000-0000",hours:"Mon–Fri, 9 AM – 6 PM ET",address:"Office address, City, State ZIP",
-  linkedin:"https://www.linkedin.com/company/workvantatechnologies/home/?viewAsMember=true",facebook:"",
-  instagram:"https://www.instagram.com/workvantatechnologies",whatsapp:"https://wa.me/9214359522"};
-function applySettings(s){
-  Object.assign(SITE,s||{});
-  document.querySelectorAll("[data-s]").forEach(el=>{el.textContent=SITE[el.dataset.s]||"";});
-  document.querySelectorAll("[data-copy-s]").forEach(b=>{b.dataset.copy=SITE[b.dataset.copyS]||"";});
-  document.querySelectorAll("[data-link]").forEach(a=>{
-    const u=SITE[a.dataset.link]; a.style.display=u?"":"none"; if(u) a.href=u;
-  });
-}
-applySettings();
-if(location.protocol.startsWith("http")){
-  fetch(API+"/api/settings").then(r=>r.ok?r.json():Promise.reject()).then(applySettings).catch(()=>{});
-}
-let JOBS = [
+const JOBS = [
   {t:"Java Full Stack Developer",c:"IT",loc:"Dallas, TX",mode:"Hybrid",type:"W2",auth:ALL,skills:["Java","Spring Boot","React"]},
   {t:"Data Science",c:"IT",loc:"Remote (US)",mode:"Remote",type:"W2 / C2C",auth:ALL,skills:["Python","Spark","AWS"]},
   {t:"Salesforce Developer",c:"IT",loc:"Charlotte, NC",mode:"Hybrid",type:"W2",auth:ALL,skills:["Apex","LWC","Integrations"]},
@@ -946,9 +932,6 @@ function renderJobs(){
 }
 ["fQ","fAuth","fCat","fMode"].forEach(id=>$(id).addEventListener("input",renderJobs));
 renderJobs();
-if(location.protocol.startsWith("http")){
-  fetch(API+"/api/jobs").then(r=>r.ok?r.json():Promise.reject()).then(d=>{JOBS=d;renderJobs();}).catch(()=>{});
-}
 
 $("jobList").addEventListener("click",e=>{
   const b=e.target.closest("[data-apply]"); if(!b) return;
@@ -977,7 +960,7 @@ $("applyForm").addEventListener("submit",async e=>{
   if(msg){$("aErr").textContent=msg;$("aErr").hidden=false;return;}
   $("aErr").hidden=true;
     const sbtn=e.target.querySelector('button[type=submit]');
-    if(window.WORKVANTA_SHEET_URL || location.protocol.startsWith("http")){
+    if(window.WORKVANTA_SHEET_URL){
       sbtn.disabled=true;sbtn.textContent="Sending...";
       try{await window.sendApplication();}
       catch(err){$("aErr").textContent=err&&err.message?err.message:"Something went wrong sending your application. Please try again.";$("aErr").hidden=false;sbtn.disabled=false;sbtn.textContent="Submit resume";return;}
@@ -1013,15 +996,15 @@ const KB = [
   {k:["nurse","health","rn","medical","coding"],q:"Healthcare jobs?",a:"We place nurses, allied health, medical coders and healthcare IT professionals. I've filtered the job list to healthcare for you.",act:"hc"},
   {k:["pay","fee","price","cost","plan","installment","charge"],q:"Payment plan?",a:"We offer 3 options: $2,500 after 5 interviews, $2,500 on your offer letter, or $5,000 in 2 easy installments. I've taken you to the Payment Plan section.",act:"pricing"},
   {k:["w2","c2c","1099","contract"],q:"W2 or C2C?",a:"We offer both, depending on the client and your work authorization. Your recruiter will explain which options apply to you."},
-  {k:["contact","call","phone","email","talk","recruiter"],q:"Talk to a recruiter",a:"Email {email} or call {phone}, {hours}.",act:"contact"}
+  {k:["contact","call","phone","email","talk","recruiter"],q:"Talk to a recruiter",a:"Email info@workvanta.com or call +1 (504) 318-8521, Monday to Friday, 9 AM – 6 PM ET.",act:"contact"}
 ];
 const body=$("asstBody");
-function say(text,who){const d=document.createElement("div");d.className="msg "+who;d.textContent=who==="bot"?text.replace(/\{(\w+)\}/g,(m,k)=>SITE[k]||m):text;body.appendChild(d);body.scrollTop=body.scrollHeight;}
+function say(text,who){const d=document.createElement("div");d.className="msg "+who;d.textContent=text;body.appendChild(d);body.scrollTop=body.scrollHeight;}
 function answer(input){
   const t=input.toLowerCase();
   const hit=KB.find(x=>x.q.toLowerCase()===t) || KB.find(x=>x.k.some(k=>t.includes(k)));
   setTimeout(()=>{
-    if(!hit){ say("I'm not sure about that one. A recruiter can help: email {email}, or submit your resume and we'll reach out.","bot"); return; }
+    if(!hit){ say("I'm not sure about that one. A recruiter can help: email info@workvanta.com, or submit your resume and we'll reach out.","bot"); return; }
     say(hit.a,"bot");
     if(hit.act==="jobs"){ $("jobs").scrollIntoView({behavior:"smooth"}); }
     if(hit.act==="hc"){ $("fCat").value="Healthcare"; renderJobs(); $("jobs").scrollIntoView({behavior:"smooth"}); }
@@ -1049,18 +1032,10 @@ window.WORKVANTA_SHEET_URL = "";
 /* =============================================================================== */
 window.sendApplication = async function(){
   const v=id=>document.getElementById(id).value.trim();
-  const f=document.getElementById("aFile").files[0];
-  if(f && f.size>4*1024*1024) throw new Error("Your resume is over 4 MB. Please attach a smaller file.");
-  if(!window.WORKVANTA_SHEET_URL && location.protocol.startsWith("http")){
-    const fd=new FormData();
-    [["name","aName"],["email","aEmail"],["phone","aPhone"],["auth","aAuth"],["role","aRole"],["exp","aExp"]].forEach(([k,id])=>fd.append(k,v(id)));
-    if(f) fd.append("file",f);
-    const r=await fetch(API+"/api/apply",{method:"POST",body:fd});
-    if(!r.ok){let m="Something went wrong sending your application. Please try again.";try{m=(await r.json()).error||m}catch(e){}throw new Error(m);}
-    return;
-  }
   const payload={name:v("aName"),email:v("aEmail"),phone:v("aPhone"),auth:v("aAuth"),role:v("aRole"),exp:v("aExp")};
+  const f=document.getElementById("aFile").files[0];
   if(f){
+    if(f.size>4*1024*1024) throw new Error("Your resume is over 4 MB. Please attach a smaller file.");
     const data=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(",")[1]);r.onerror=()=>rej(new Error("Could not read your resume file."));r.readAsDataURL(f);});
     payload.file={name:f.name,type:f.type||"application/octet-stream",data};
   }
